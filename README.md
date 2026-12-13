@@ -49,7 +49,9 @@ node hover.test.cjs
 
 The first fixture checks event routing with jsdom. The second uses Playwright and Chrome for layout, masking, scrolling and timing. Neither replaces a live restart test.
 
-## Related plugin
+## Related plugins
+
+[Click to Send](https://github.com/nanan00/click-to-send) makes Enter insert a new line and keeps the chat editor compact. Use the Send button to submit.
 
 [Left Navigation Toggle](https://github.com/nanan00/left-nav-toggle) hides the full navigation column for more tab space. Neither plugin requires the other.
 
